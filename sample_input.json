@@ -1,0 +1,28 @@
+{
+  "nooglers": [
+    {"id": "n1", "name": "Alice"},
+    {"id": "n2", "name": "Bob"},
+    {"id": "n3", "name": "Charlie"},
+    {"id": "n4", "name": "David"},
+    {"id": "n5", "name": "Eve"},
+    {"id": "n6", "name": "Frank"}
+  ],
+  "teams": [
+    {"id": "t1", "name": "Search Engine", "capacity": 2},
+    {"id": "t2", "name": "Ads Core", "capacity": 2},
+    {"id": "t3", "name": "DeepMind Infra", "capacity": 2}
+  ],
+  "noogler_preferences": {
+    "n1": ["t1", "t3", "t2"],
+    "n2": ["t2", "t1", "t3"],
+    "n3": ["t1", "t2", "t3"],
+    "n4": ["t3", "t1", "t2"],
+    "n5": ["t2", "t3", "t1"],
+    "n6": ["t3", "t2", "t1"]
+  },
+  "team_preferences": {
+    "t1": ["n1", "n3", "n2", "n5", "n4", "n6"],
+    "t2": ["n2", "n5", "n6", "n1", "n3", "n4"],
+    "t3": ["n4", "n6", "n2", "n3", "n1", "n5"]
+  }
+}
